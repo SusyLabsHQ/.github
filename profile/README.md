@@ -21,7 +21,7 @@ SusyLabs is an Australian technology and intellectual property company. We resea
 | | What it is | Status |
 |---|---|---|
 | [**QuantumAI Blockchain**](https://github.com/QuantumAI-Blockchain) | A general-purpose Layer 1 blockchain with its own currency and the QVM, an EVM-compatible virtual machine. [qbc.network](https://qbc.network/) | **LIVE**. Governed, and operated by SusyLabs. The QVM is for internal use only today |
-| [**Attesva**](https://github.com/Attesva) | An independent platform to see, control and keep records of an organisation's AI. [attesva.com](https://attesva.com/) | **Private preview**. Not a public service yet |
+| [**Attesva**](https://github.com/Attesva) | An independent platform to see, control and keep records of an organisation's AI. [attesva.com](https://attesva.com/) | **In build**. Only the website is live. The product is not publicly available yet |
 | [**AethersMind**](https://github.com/Aethersmind) | Our research reference implementation: an AI whose model identity and training record are committed on chain. [aethersmind.com](https://aethersmind.com/) | **Research reference implementation** |
 | **Orchestrator** | Applied AI agents, engineered around a business and delivered to its own repository. [susylabs.com/orchestrator](https://susylabs.com/orchestrator) | **BUILT**. In shadow mode in our own trade business. No paying client yet |
 | **QV wallet** | A desktop custody and governance console for validators and institutions | **BUILT**. Internal test releases only |
