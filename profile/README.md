@@ -1,42 +1,100 @@
+<div align="center">
+
 # SusyLabs
 
-**Independent, model-agnostic infrastructure for AI identity, provenance and verification.**
+**Independent AI trust and verification infrastructure, built on post-quantum cryptography.**
+
+[susylabs.com](https://susylabs.com/) · [Research](https://susylabs.com/research) · [Infrastructure](https://susylabs.com/infrastructure) · [Roadmap](https://susylabs.com/roadmap) · [Trust](https://susylabs.com/trust) · [Investors](https://susylabs.com/investors)
 
 Gold Coast, Australia
 
-[susylabs.com](https://susylabs.com) · [Research](https://susylabs.com/research) · [Roadmap](https://susylabs.com/roadmap) · [Trust](https://susylabs.com/trust) · [Contact](https://susylabs.com/contact)
+</div>
 
-SusyLabs is an Australian technology and intellectual property company. We build infrastructure that lets any AI system establish identity, provenance, verification and settlement, whoever built the model. Today the network records provenance commitments for one reference AI. Verification of other providers' AI is the roadmap.
+---
 
-This is the SusyLabs company organisation. Its repositories are private.
+SusyLabs is an Australian technology and intellectual property company. We research, engineer and operate a blockchain, the evidence and governance products built on it, and applied AI for working businesses. Our infrastructure is model-agnostic: it is meant to serve any AI system, whoever built the model. SusyLabs is not owned by a model provider.
 
-## Where to find our work
+**Mission:** build the infrastructure the AI industry can use, regardless of which company builds the AI.
 
-| Organisation | What it holds |
-|---|---|
-| [SusyLabs Research](https://github.com/SusyLabs-Research) | Published papers and the code that lets anyone check them |
-| [QuantumAI-Blockchain](https://github.com/QuantumAI-Blockchain) | The QBC network |
-| [Attesva](https://github.com/Attesva) | Independent AI governance platform |
-| [AethersMind](https://github.com/Aethersmind) | Our reference AI |
-| [Velqorah](https://github.com/Velqorah) | A future product, in development |
+## What we build
 
-## Where things stand
-
-| Work | Status | What that means here |
+| | What it is | Status |
 |---|---|---|
-| [QBC network](https://susylabs.com/network) | Live | A governed Layer 1 with approved validators, operated by SusyLabs. No outside operator yet |
-| [AethersMind](https://susylabs.com/aethersmind) | Research reference implementation | Internal reference AI. Its commitments are self-attested, signed by SusyLabs |
-| [Attesva](https://attesva.com) | Private preview | Not a public service yet. Some parts are built, others are designed or planned |
-| [Orchestrator](https://susylabs.com/orchestrator) | Built | Applied AI agents, in shadow mode in our own trade business. No paying client yet |
+| [**QuantumAI Blockchain**](https://github.com/QuantumAI-Blockchain) | A general-purpose Layer 1 blockchain with its own currency and the QVM, an EVM-compatible virtual machine. [qbc.network](https://qbc.network/) | **LIVE**. Governed, and operated by SusyLabs. The QVM is for internal use only today |
+| [**Attesva**](https://github.com/Attesva) | An independent platform to see, control and keep records of an organisation's AI. [attesva.com](https://attesva.com/) | **Private preview**. Not a public service yet |
+| [**AethersMind**](https://github.com/Aethersmind) | Our research reference implementation: an AI whose model identity and training record are committed on chain. [aethersmind.com](https://aethersmind.com/) | **Research reference implementation** |
+| **Orchestrator** | Applied AI agents, engineered around a business and delivered to its own repository. [susylabs.com/orchestrator](https://susylabs.com/orchestrator) | **BUILT**. In shadow mode in our own trade business. No paying client yet |
+| **QV wallet** | A desktop custody and governance console for validators and institutions | **BUILT**. Internal test releases only |
+| [**Velqorah**](https://github.com/Velqorah) | A future product | In development. No technical information is published |
 
-**Live** means running in public. **Built** means implemented and tested, not yet in public use. **Designed** means specified, in research or development. **Planned** means proposed.
+**LIVE** means running today. **BUILT** means implemented and tested, not yet in public use. **DESIGNED** means specified, in research or development. **PLANNED** means proposed.
 
-No third-party security audit has been completed, and nothing verifies AI inference today. See [evidence levels](https://susylabs.com/evidence-levels) for how we grade our own claims.
+## How we grade evidence
 
-## Contact
+A record, a signature, a hardware attestation and a proof are different things. We label which one a claim rests on, and only L3 and L4 are called verification.
 
-- General: info@susylabs.com
-- Security reports: security@susylabs.com ([policy](https://susylabs.com/security)). Please do not open a public issue
-- Follow: [LinkedIn](https://www.linkedin.com/company/susylabs-ai/) · [X](https://x.com/SusyLabsAi) · [Instagram](https://www.instagram.com/susylabs/) · [Facebook](https://www.facebook.com/susylabs) · [Threads](https://www.threads.com/@susylabs)
+| Level | What it shows | Today |
+|---|---|---|
+| **L1** Integration record | A request was answered | **PLANNED** |
+| **L2** Signed attestation | A named key vouches for the model, input and output | **LIVE** for one reference AI, signed by SusyLabs |
+| **L3** Hardware-backed evidence | The workload ran in a measured environment | **PLANNED** |
+| **L4** Cryptographic proof | This model produced this output | **PLANNED** |
 
-© 2026 SusyLabs Pty Ltd
+More: [evidence levels](https://susylabs.com/evidence-levels).
+
+## Research and intellectual property
+
+We publish our papers with their limits, and the code that lets anyone check them, at [SusyLabs Research](https://github.com/SusyLabs-Research). All three are preprints and none is peer reviewed yet.
+
+- [Post-Quantum Confidential Transactions with In-Runtime STARK Verification](https://susylabs.com/papers/pq-confidential-stark) · [DOI](https://doi.org/10.5281/zenodo.25493428)
+- [Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work](https://susylabs.com/papers/vqe-useful-work-consensus) · [DOI](https://doi.org/10.5281/zenodo.25502678)
+- [Statistical Zero-Knowledge for Masked-Trace STARKs: A Proof Roadmap](https://susylabs.com/papers/masked-trace-stark-zk-roadmap) · [DOI](https://doi.org/10.5281/zenodo.25493445)
+
+Three Australian provisional patent applications were filed on 27 November 2026 and are pending. No patent is granted and no trade mark is registered. [Details](https://susylabs.com/ip).
+
+## Roadmap
+
+Six milestones, all **PLANNED**, each with measurable [acceptance criteria](https://susylabs.com/roadmap).
+
+| | Milestone |
+|---|---|
+| **M1** | External model demonstrator |
+| **M2** | Model identity registry, open to any account |
+| **M3** | Receipt standard and API |
+| **M4** | Independent proof verification |
+| **M5** | External training and checkpoint coordination |
+| **M6** | Outside validators, multi-party governance and enterprise deployment |
+
+## Principles
+
+1. Infrastructure should be neutral.
+2. Evidence has levels.
+3. Say what is true today.
+4. Security is architectural.
+5. Test in real operations.
+6. Infrastructure should be inspectable.
+
+Two hard limits: no unattended consensus cutover, and no custody keys generated by an AI agent. [Read the principles](https://susylabs.com/principles).
+
+## Where we are, plainly
+
+- There are no customers or partners yet for the infrastructure, and no partnership with any AI provider exists.
+- SusyLabs operates the network today. There is no outside validator operator yet.
+- Nothing verifies AI inference today.
+- No third-party security audit has been completed.
+
+## Company
+
+| | |
+|---|---|
+| **Legal entity** | SusyLabs Pty Ltd, Gold Coast, Queensland, Australia |
+| **Founder and CEO** | [Ash Brown](https://www.linkedin.com/in/ashbthunder/) |
+| **General** | info@susylabs.com |
+| **Security reports** | security@susylabs.com ([policy](https://susylabs.com/security)). Please do not open a public issue |
+| **Research** | research@susylabs.com |
+| **Investors** | [susylabs.com/investors](https://susylabs.com/investors), for sophisticated and professional investors |
+| **Follow** | [LinkedIn](https://www.linkedin.com/company/susylabs-ai/) · [X](https://x.com/SusyLabsAi) · [Instagram](https://www.instagram.com/susylabs/) · [Facebook](https://www.facebook.com/susylabs) · [Threads](https://www.threads.com/@susylabs) |
+
+Product source repositories in this organisation are private.
+
+<sub>Nothing here is an offer of securities or tokens. QBC has no market, no guaranteed value and may have little or no value. Not affiliated with SUSY LABS PTE. LTD. (Singapore) or SustLabs. © 2026 SusyLabs Pty Ltd</sub>
