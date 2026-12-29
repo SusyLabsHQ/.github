@@ -2,7 +2,7 @@
 
 # SusyLabs
 
-**Independent AI trust and verification infrastructure, built on post-quantum cryptography.**
+**A research and intellectual property company. We build AI trust infrastructure, a post-quantum blockchain, and new technology from our own lab.**
 
 [susylabs.com](https://susylabs.com/) · [Research](https://susylabs.com/research) · [Infrastructure](https://susylabs.com/infrastructure) · [Roadmap](https://susylabs.com/roadmap) · [Trust](https://susylabs.com/trust) · [Investors](https://susylabs.com/investors)
 
@@ -12,7 +12,7 @@ Gold Coast, Australia
 
 ---
 
-SusyLabs is an Australian technology and intellectual property company. We research, engineer and operate a blockchain, the evidence and governance products built on it, and applied AI for working businesses. Our infrastructure is model-agnostic: it is meant to serve any AI system, whoever built the model. SusyLabs is not owned by a model provider.
+SusyLabs is an Australian research, technology and intellectual property company. Our lab works across quantum computing, post-quantum cryptography, verifiable AI, distributed systems and physics. From that research we engineer and operate a blockchain, evidence and governance products for AI, and applied AI for working businesses. Our infrastructure is model-agnostic: it is meant to serve any AI system, whoever built the model. SusyLabs is not owned by a model provider.
 
 **Mission:** build the infrastructure the AI industry can use, regardless of which company builds the AI.
 
@@ -44,7 +44,17 @@ More: [evidence levels](https://susylabs.com/evidence-levels).
 
 ## Research and intellectual property
 
-We publish our papers with their limits, and the code that lets anyone check them, at [SusyLabs Research](https://github.com/SusyLabs-Research). All three are preprints and none is peer reviewed yet.
+[SusyLabs Research](https://github.com/SusyLabs-Research) is our research arm. We protect what is inventive and publish what others can check.
+
+| Programme | Openness |
+|---|---|
+| **Q-CORE**: a self-improving research platform for product discovery and evolution, applied first to quantum computer design | Confidential. No quantum hardware built, and no result claimed |
+| **Post-quantum cryptography and zero-knowledge proofs** | Papers and code public |
+| **Post-quantum signatures for Bitcoin** | In internal review, not published |
+| **Mathematical physics** | Early research, not published |
+| **Frequency research** | Confidential |
+
+We publish our papers with their limits, and the code that lets anyone check them. All three are preprints and none is peer reviewed yet.
 
 - [Post-Quantum Confidential Transactions with In-Runtime STARK Verification](https://susylabs.com/papers/pq-confidential-stark) · [DOI](https://doi.org/10.5281/zenodo.25493428)
 - [Variational Quantum Eigensolver Puzzles as Verifiable Useful-Work](https://susylabs.com/papers/vqe-useful-work-consensus) · [DOI](https://doi.org/10.5281/zenodo.25502678)
