@@ -2,7 +2,7 @@
 
 # SusyLabs
 
-**A research and intellectual property company. We build AI trust infrastructure, a post-quantum blockchain, and new technology from our own lab.**
+**A research and intellectual property company. We build AI trust infrastructure, a blockchain with post-quantum coin signatures, and new technology from our own lab.**
 
 [susylabs.com](https://susylabs.com/) · [Research](https://susylabs.com/research) · [Infrastructure](https://susylabs.com/infrastructure) · [Roadmap](https://susylabs.com/roadmap) · [Trust](https://susylabs.com/trust) · [Investors](https://susylabs.com/investors)
 
